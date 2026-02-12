@@ -1,0 +1,11 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#getSide {
+    text-align: center;
+    width: 100px;
+    margin: 10px;
+}
